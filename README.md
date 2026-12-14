@@ -11,23 +11,23 @@ Every fact on the site is a claim: one dated statement with a verbatim quotation
 - `json/<table>.json`: the same rows as JSON.
 - `snapshots/YYYY-MM-DD/`: weekly snapshots (Sundays and on schema change).
 
-## Tables (export of 2026-10-22)
+## Tables (export of 2026-12-14)
 
 | Table | Rows |
 | --- | --- |
 | incidents | 226 |
-| events | 31 |
+| events | 38 |
 | actors | 311 |
 | outlets | 137 |
 | journalists | 99 |
 | cases | 4 |
-| sources | 630 |
-| claims | 1008 |
+| sources | 636 |
+| claims | 1018 |
 | tactics | 13 |
 | countries | 250 |
 | incident_tactics | 333 |
-| coverage_items | 188 |
-| explainers | 9 |
+| coverage_items | 340 |
+| explainers | 13 |
 | glossary_terms | 67 |
 | incident_actors | 386 |
 | incident_outlets | 191 |
@@ -37,9 +37,9 @@ Every fact on the site is a claim: one dated statement with a verbatim quotation
 | incident_related | 3 |
 | case_parties | 0 |
 | case_sources | 21 |
-| explainer_sources | 111 |
+| explainer_sources | 120 |
 | glossary_sources | 51 |
-| changes | 3557 |
+| changes | 3595 |
 
 ## Licence and attribution
 

@@ -32,7 +32,7 @@ id,slug,name,kind,body_type,role,office,jurisdiction,country,term_start,term_end
 31,vladimir-putin,Vladimir Putin,person,,President of Russia,,RU,RU,,,,,,published,2026-09-22T20:01:03Z,2026-09-22,2026-12-22,10,2026-09-22T20:01:02Z,2026-09-23T01:28:35Z
 32,nayib-bukele,Nayib Bukele,person,,President of El Salvador,,SV,SV,,,,,,published,2026-09-22T20:01:04Z,2026-09-22,2026-12-22,8,2026-09-22T20:01:04Z,2026-09-22T21:26:25Z
 33,hong-kong-department-of-justice,Hong Kong Department of Justice,body,agency,"Prosecuting authority, Hong Kong Special Administrative Region",,HK,HK,,,,,,published,2026-09-22T20:01:06Z,2026-09-22,2026-12-22,8,2026-09-22T20:01:05Z,2026-09-22T21:26:27Z
-34,government-of-turkiye,Government of Turkiye,body,other,National government,,TR,TR,,,,,,published,2026-09-22T20:01:11Z,2026-09-22,2026-12-22,8,2026-09-22T20:01:10Z,2026-09-22T21:26:29Z
+34,government-of-turkiye,Government of Türkiye,body,other,National government,,TR,TR,,,,,,published,2026-09-22T20:01:11Z,2026-09-22,2026-12-22,9,2026-09-22T20:01:10Z,2026-10-22T20:59:20Z
 35,congress-of-the-united-states,United States Congress,body,legislature,Federal legislature,,US,US,,,,,,published,2026-09-22T20:01:12Z,2026-09-22,2026-12-22,8,2026-09-22T20:01:11Z,2026-09-22T21:26:30Z
 36,jeff-landry,Jeff Landry,person,,Governor of Louisiana,,US-LA,US,,,,,,published,2026-09-22T22:29:59Z,2026-09-22,2026-12-22,1,2026-09-22T22:29:58Z,2026-09-22T22:29:59Z
 37,narendra-modi,Narendra Modi,person,,Prime Minister of India,,IN,IN,,,,,,published,2026-09-22T22:30:01Z,2026-09-22,2026-12-22,3,2026-09-22T22:30:00Z,2026-09-23T01:28:17Z

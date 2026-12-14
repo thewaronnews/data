@@ -553,5 +553,50 @@
     "explainer_id": 9,
     "source_id": 618,
     "sort": 15
+  },
+  {
+    "explainer_id": 10,
+    "source_id": 634,
+    "sort": 0
+  },
+  {
+    "explainer_id": 10,
+    "source_id": 635,
+    "sort": 1
+  },
+  {
+    "explainer_id": 10,
+    "source_id": 636,
+    "sort": 2
+  },
+  {
+    "explainer_id": 11,
+    "source_id": 92,
+    "sort": 0
+  },
+  {
+    "explainer_id": 11,
+    "source_id": 100,
+    "sort": 1
+  },
+  {
+    "explainer_id": 12,
+    "source_id": 327,
+    "sort": 0
+  },
+  {
+    "explainer_id": 12,
+    "source_id": 508,
+    "sort": 1
+  },
+  {
+    "explainer_id": 13,
+    "source_id": 161,
+    "sort": 0
+  },
+  {
+    "explainer_id": 13,
+    "source_id": 633,
+    "sort": 1
   }
 ]

@@ -3556,3 +3556,41 @@ id,changed_at,kind,record_type,record_id,claim_id,old_value,new_value,reason,is_
 3555,2026-10-21T09:37:30Z,claim_new,incident,1,1008,,"CNN counsel sends demand letter to Justice Department over Air Force One exclusion, 2026-10-19",,0
 3556,2026-10-21T09:37:32Z,record_revised,incident,1,,,,update: CNN demand letter 2026-10-19 (claim 1008),0
 3557,2026-10-21T09:41:39Z,source_offline,,,,live,dead,source 159,0
+3558,2026-10-22T20:58:44Z,record_revised,incident,162,,,,"Spelling standardized to Türkiye (diacritic restored); no change to facts, sources or URL.",0
+3559,2026-10-22T20:58:59Z,record_revised,incident,163,,,,"Spelling standardized to Türkiye (diacritic restored); no change to facts, sources or URL.",0
+3560,2026-10-22T20:59:02Z,record_revised,incident,165,,,,"Spelling standardized to Türkiye (diacritic restored); no change to facts, sources or URL.",0
+3561,2026-10-22T20:59:05Z,record_revised,incident,135,,,,"Spelling standardized to Türkiye (diacritic restored); no change to facts, sources or URL.",0
+3562,2026-10-22T20:59:08Z,record_revised,incident,178,,,,"Spelling standardized to Türkiye (diacritic restored); no change to facts, sources or URL.",0
+3563,2026-10-22T20:59:10Z,record_revised,incident,152,,,,"Spelling standardized to Türkiye (diacritic restored); no change to facts, sources or URL.",0
+3564,2026-10-22T20:59:13Z,record_revised,incident,144,,,,"Spelling standardized to Türkiye (diacritic restored); no change to facts, sources or URL.",0
+3565,2026-10-22T20:59:16Z,record_revised,incident,123,,,,"Spelling standardized to Türkiye (diacritic restored); no change to facts, sources or URL.",0
+3566,2026-10-22T20:59:19Z,record_revised,incident,146,,,,"Spelling standardized to Türkiye (diacritic restored); no change to facts, sources or URL.",0
+3567,2026-10-22T20:59:21Z,record_revised,actor,34,,,,"Spelling standardized to Türkiye (diacritic restored); no change to facts, sources or URL.",0
+3568,2026-10-22T20:59:23Z,record_revised,outlet,75,,,,"Spelling standardized to Türkiye (diacritic restored); no change to facts, sources or URL.",0
+3569,2026-10-22T20:59:25Z,record_revised,journalist,6,,,,"Spelling standardized to Türkiye (diacritic restored); no change to facts, sources or URL.",0
+3570,2026-10-22T20:59:34Z,record_revised,incident,27,,,,"Dating made unambiguous: the entry covers the 1927 closure of The Saturday Press and the 1 June 1931 Supreme Court ruling in Near v. Minnesota. Title now names both years; ended_on set to the ruling date so structured data shows 1927 to 1931-06-01. occurred_on unchanged (1927, year precision).",0
+3571,2026-10-22T21:08:18Z,claim_superseded,incident,135,1009,"Council of State ruling, April 1, 2021","Council of State ruling, April 1, 2021",Spelling standardized to Türkiye; statement otherwise identical.,0
+3572,2026-10-22T21:08:20Z,record_revised,incident,135,,,,Claim 566 superseded by 1009 (Türkiye spelling); prose citation markers repointed.,0
+3573,2026-10-22T21:08:28Z,claim_superseded,incident,123,1010,CPJ says the law stifles reporting,CPJ says the law stifles reporting,Spelling standardized to Türkiye; statement otherwise identical.,0
+3574,2026-10-22T21:08:30Z,record_revised,incident,123,,,,Claim 462 superseded by 1010 (Türkiye spelling); prose citation markers repointed.,0
+3575,2026-10-22T21:08:31Z,claim_superseded,incident,146,1011,"fines, February 22, 2023","fines, February 22, 2023",Spelling standardized to Türkiye; statement otherwise identical.,0
+3576,2026-10-22T21:08:33Z,record_revised,incident,146,,,,Claim 585 superseded by 1011 (Türkiye spelling); prose citation markers repointed.,0
+3577,2026-10-27T09:37:48Z,claim_new,incident,1,1012,,"Trump says he may move the White House press corps, 2026-10-24",,0
+3578,2026-10-27T09:37:50Z,record_revised,incident,1,,,,update: Trump says he may move press corps 2026-10-24 (claim 1012),0
+3579,2026-10-28T09:38:33Z,source_offline,,,,live,dead,source 580,0
+3580,2026-10-29T09:39:38Z,claim_new,incident,1,1013,,"Plaintiffs file amended complaint seeking Oval Office and Air Force One access, 2026-10-28",,0
+3581,2026-10-29T09:39:40Z,record_revised,incident,1,,,,update: amended complaint 2026-10-28 (claim 1013),0
+3582,2026-11-07T12:43:31Z,claim_new,incident,1,1014,,"Plaintiffs file further preliminary injunction motion, 2026-11-04",,0
+3583,2026-11-07T12:43:33Z,claim_new,incident,1,1015,,"Court sets briefing schedule and 2026-12-02 hearing, 2026-11-05",,0
+3584,2026-11-07T12:43:34Z,claim_new,incident,1,1016,,"Reporters Committee moves to file amicus brief, 2026-11-06",,0
+3585,2026-11-07T12:43:36Z,record_revised,incident,1,,,,"update: further PI motion, schedule order, amicus motion 2026-11-04..06 (claims 1014,1015,1016)",0
+3586,2026-11-08T14:52:00Z,claim_new,incident,1,1017,,"Plaintiffs file supplemental declaration of Alicia Jennings, 2026-11-06",,0
+3587,2026-11-08T14:52:02Z,record_revised,incident,1,,,,update: supplemental declaration 2026-11-06 (claims 1017),0
+3588,2026-11-17T00:38:30Z,claim_new,incident,1,1018,,"Court grants Reporters Committee amicus motion, 2026-11-10",,0
+3589,2026-11-17T00:38:32Z,record_revised,incident,1,,,,update: amicus order 2026-11-10 (claims 1018),0
+3590,2026-11-17T00:38:51Z,source_restored,,,,dead,live,source 159,0
+3591,2026-11-17T00:40:49Z,source_restored,,,,dead,live,source 580,0
+3592,2026-12-10T17:44:29Z,record_published,explainer,10,,,,first publication,0
+3593,2026-12-10T17:44:30Z,record_published,explainer,11,,,,first publication,0
+3594,2026-12-10T17:44:31Z,record_published,explainer,12,,,,first publication,0
+3595,2026-12-10T17:44:31Z,record_published,explainer,13,,,,first publication,0

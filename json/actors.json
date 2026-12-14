@@ -761,7 +761,7 @@
   {
     "id": 34,
     "slug": "government-of-turkiye",
-    "name": "Government of Turkiye",
+    "name": "Government of Türkiye",
     "kind": "body",
     "body_type": "other",
     "role": "National government",
@@ -777,9 +777,9 @@
     "published_at": "2026-09-22T20:01:11Z",
     "reviewed_on": "2026-09-22",
     "next_review_on": "2026-12-22",
-    "revision": 8,
+    "revision": 9,
     "created_at": "2026-09-22T20:01:10Z",
-    "updated_at": "2026-09-22T21:26:29Z"
+    "updated_at": "2026-10-22T20:59:20Z"
   },
   {
     "id": 35,

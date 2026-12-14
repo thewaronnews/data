@@ -30,3 +30,10 @@ id,incident_id,case_id,occurred_on,occurred_on_precision,kind,label,claim_id,pub
 36,1,,2026-10-13,day,ruling,"Judge Timothy Kelly grants a preliminary injunction barring the administration from banning CNN, MS NOW and Politico from the White House complex while the lawsuit proceeds",1004,published,2026-10-14T09:40:18Z
 37,1,,2026-10-14,day,filing,Defendants file a notice of interlocutory appeal to the D.C. Circuit from the preliminary injunction order and opinion,1006,published,2026-10-15T09:34:13Z
 38,1,,2026-10-19,day,statement,CNN's outside counsel sends the Justice Department a demand letter over CNN's exclusion from Air Force One and pool duties,1008,published,2026-10-21T09:37:31Z
+39,1,,2026-10-24,day,statement,Trump says in a social media post he may move the White House press corps to a different location,1012,published,2026-10-27T09:37:48Z
+40,1,,2026-10-28,day,filing,"CNN, MS NOW and Politico file an amended complaint seeking access to the Oval Office and Air Force One",1013,published,2026-10-29T09:39:38Z
+41,1,,2026-11-04,day,filing,Plaintiffs file a further motion for a preliminary injunction and request an expedited hearing,1014,published,2026-11-07T12:43:32Z
+42,1,,2026-11-05,day,hearing,"Court sets briefing deadlines and a December 2, 2026 hearing on the further preliminary injunction motion",1015,published,2026-11-07T12:43:33Z
+43,1,,2026-11-06,day,filing,Reporters Committee for Freedom of the Press moves to file an amicus brief on the further preliminary injunction motion,1016,published,2026-11-07T12:43:34Z
+44,1,,2026-11-06,day,filing,Plaintiffs file a supplemental declaration of Alicia Jennings in support of the further preliminary injunction motion,1017,published,2026-11-08T14:52:00Z
+45,1,,2026-11-10,day,ruling,Judge grants the Reporters Committee for Freedom of the Press leave to file an amicus brief on the further preliminary injunction motion,1018,published,2026-11-17T00:38:31Z
